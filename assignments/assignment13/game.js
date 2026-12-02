@@ -1,6 +1,7 @@
 const startButton = document.getElementById("start-button");
 const nextButton = document.getElementById("next-button");
 const restartButton = document.getElementById("restart-button");
+const hintButton = document.getElementById("hint-button");
 
 const introduction = document.querySelector(".game-introduction");
 const gameArea = document.getElementById("game-area");
@@ -13,6 +14,7 @@ const sentenceDisplay = document.getElementById("sentence");
 const questionImage = document.getElementById("question-image");
 const answerChoices = document.getElementById("answer-choices");
 const feedback = document.getElementById("feedback");
+const hintText = document.getElementById("hint-text");
 
 const finalScore = document.getElementById("final-score");
 const accuracyDisplay = document.getElementById("accuracy");
@@ -32,7 +34,9 @@ function shuffleArray(array) {
 }
 
 async function loadQuestions() {
-    const response = await fetch("questions.json");
+    const response = await fetch("questions.json", {
+        cache: "no-store"
+    });
 
     if (!response.ok) {
         throw new Error("The question file could not be loaded.");
@@ -71,10 +75,18 @@ async function startGame() {
 
 function showQuestion() {
     questionAnswered = false;
+
     feedback.textContent = "";
     feedback.className = "feedback";
+
     nextButton.hidden = true;
     answerChoices.innerHTML = "";
+
+    hintText.textContent = "";
+    hintText.hidden = true;
+
+    hintButton.disabled = false;
+    hintButton.textContent = "Show Hint";
 
     const currentQuestion = gameQuestions[currentQuestionIndex];
 
@@ -101,12 +113,27 @@ function showQuestion() {
     });
 }
 
+function showHint() {
+    if (questionAnswered) {
+        return;
+    }
+
+    const currentQuestion = gameQuestions[currentQuestionIndex];
+
+    hintText.textContent = `Hint: ${currentQuestion.hint}`;
+    hintText.hidden = false;
+
+    hintButton.disabled = true;
+    hintButton.textContent = "Hint Shown";
+}
+
 function checkAnswer(selectedChoice, selectedButton) {
     if (questionAnswered) {
         return;
     }
 
     questionAnswered = true;
+    hintButton.disabled = true;
 
     const currentQuestion = gameQuestions[currentQuestionIndex];
     const buttons = answerChoices.querySelectorAll(".answer-button");
@@ -191,3 +218,4 @@ function showResults() {
 startButton.addEventListener("click", startGame);
 restartButton.addEventListener("click", startGame);
 nextButton.addEventListener("click", nextQuestion);
+hintButton.addEventListener("click", showHint);

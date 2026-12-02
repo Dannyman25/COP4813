@@ -4,6 +4,7 @@
         "choices": ["exhausted", "curious", "careless"],
         "answer": "exhausted",
         "explanation": "Exhausted means extremely tired.",
+        "hint": "Look for a word that means extremely tired.",
         "image": "images/exhausted-hiker.png",
         "alt": "An exhausted hiker resting on a trail"
     },
@@ -12,6 +13,7 @@
         "choices": ["confusing", "clear", "ordinary"],
         "answer": "clear",
         "explanation": "Clear instructions are easy to understand.",
+        "hint": "Look for a word that means easy to understand.",
         "image": "images/clear-instructions.png",
         "alt": "A person presenting clear instructions"
     },
@@ -20,6 +22,7 @@
         "choices": ["fragile", "enormous", "smooth"],
         "answer": "fragile",
         "explanation": "Fragile objects can break easily.",
+        "hint": "Look for a word that means easily breakable.",
         "image": "images/fragile-glass.png",
         "alt": "A fragile drinking glass being handled carefully"
     },
@@ -28,6 +31,7 @@
         "choices": ["applaud", "whisper", "disappear"],
         "answer": "applaud",
         "explanation": "To applaud means to show approval by clapping.",
+        "hint": "Look for a word that means to show approval by clapping.",
         "image": "images/audience-applauding.png",
         "alt": "An audience applauding a performance"
     },
@@ -36,6 +40,7 @@
         "choices": ["determined", "surprised", "uncertain"],
         "answer": "determined",
         "explanation": "Determined means strongly committed to reaching a goal.",
+        "hint": "Look for a word that means strongly committed to reaching a goal.",
         "image": "images/determined-student.png",
         "alt": "A determined student studying for an exam"
     },
@@ -44,6 +49,7 @@
         "choices": ["cheerful", "peaceful", "eerie"],
         "answer": "eerie",
         "explanation": "Eerie describes something strange or frightening.",
+        "hint": "Look for a word that means strange or frightening.",
         "image": "images/eerie-house.png",
         "alt": "An eerie abandoned house during a storm"
     },
@@ -52,6 +58,7 @@
         "choices": ["accurate", "colorful", "temporary"],
         "answer": "accurate",
         "explanation": "Accurate information is correct and free from errors.",
+        "hint": "Look for a word that means correct and free from errors.",
         "image": "images/accurate-scientist.png",
         "alt": "A scientist carefully recording accurate results"
     },
@@ -60,6 +67,7 @@
         "choices": ["brief", "thorough", "careless"],
         "answer": "thorough",
         "explanation": "Thorough means complete and detailed.",
+        "hint": "Look for a word that means complete and detailed.",
         "image": "images/thorough-report.png",
         "alt": "A detailed report representing a thorough explanation"
     },
@@ -68,6 +76,7 @@
         "choices": ["surrender", "persevere", "complain"],
         "answer": "persevere",
         "explanation": "To persevere means to continue despite difficulty.",
+        "hint": "Look for a word that means to continue despite difficulty.",
         "image": "images/team-persevering.png",
         "alt": "A team persevering during a difficult competition"
     },
@@ -76,6 +85,7 @@
         "choices": ["quiet", "crowded", "bright"],
         "answer": "quiet",
         "explanation": "The ticking clock suggests that the library was quiet.",
+        "hint": "Look for a word that means silent or peaceful.",
         "image": "images/quiet-library.png",
         "alt": "A quiet library with rows of books"
     },
@@ -84,6 +94,7 @@
         "choices": ["helpful", "unclear", "accurate"],
         "answer": "unclear",
         "explanation": "Unclear directions are difficult to understand or follow.",
+        "hint": "Look for a word that means difficult to understand.",
         "image": "images/unclear-directions.png",
         "alt": "Confusing signs representing unclear directions"
     },
@@ -92,6 +103,7 @@
         "choices": ["generous", "reluctant", "impatient"],
         "answer": "generous",
         "explanation": "Generous means willing to give or share with others.",
+        "hint": "Look for a word that means willing to give or share with others.",
         "image": "images/generous-student.png",
         "alt": "A generous student sharing school supplies"
     }
